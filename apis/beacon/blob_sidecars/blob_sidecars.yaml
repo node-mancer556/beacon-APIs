@@ -1,6 +1,7 @@
 get:
   operationId: getBlobSidecars
   summary: Get blob sidecars  
+  deprecated: true
   description: |
     Retrieves blob sidecars for a given block id.
     Depending on `Accept` header it can be returned either as json or as bytes serialized by SSZ.
